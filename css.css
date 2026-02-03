@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#list {
+    display: flex;
+    width: 70px;
+    height: 100vh;
+    padding: 20px 15px;
+    background-color: #00b7ff55;
+    list-style: none;
+    overflow: hidden;
+    align-items: center;
+    transition: 0.2s;
+}
+
+#list .user {
+    margin-left: 8PX;
+}
+
+#list:hover {
+    width: 260px;
+    overflow: visible;
+}
+
+ul {
+    list-style: none;
+    position: relative;
+    height: 95%;
+}
+
+ul li {
+    display: flex;
+    padding: 0px;
+    font-size: 30px;
+    margin: 20px 0;
+    justify-items: center;
+    /* background-color: #ff0000; */
+    border-radius: 8px;
+}
+
+ul li a {
+    width: 100%;
+    height: 40px;
+    padding: 15px 20px;
+    text-decoration: none;
+    gap: 30px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+    transition: 0.5s;
+}
+
+ul li a:hover,
+.active,
+#dataInfo .box:hover,
+td:hover {
+    background-color: #ffffff55;
+}
+
+ul li a i {
+    gap: 40px;
+    font-size: 40px;
+    text-align: center;
+    width: 60px;
+}
+
+#logOut {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+#logOut a {
+    background-color: #ff0000;
+    border-radius: 8px;
+}
+
+#logOut a:hover {
+    background-color: #ffffff55;
+}
+
+.user {
+    gap: 15px;
+    align-items: center;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px #ffffff solid;
+    flex-shrink: 0;
+}
+
+.user img {
+    width: 100%;
+}
+
+.user span {
+    white-space: nowrap;
+    text-transform: capitalize;
+}
+
+.content {
+    width: 100%;
+    margin: 10px;
+    min-width: 0;
+}
+
+.title {
+    align-items: center;
+    background-color: rgb(55, 136, 136);
+    justify-content: space-between;
+    padding: 20px;
+    display: flex;
+    border-radius: 9px;
+    margin: 10px 0;
+}
+
+#dataInfo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#dataInfo .box {
+    display: flex;
+    background-color: #123;
+    flex-basis: 150px;
+    height: 150px;
+    flex-grow: 1;
+    align-items: center;
+    border-radius: 8px;
+    justify-content: space-around;
+}
+
+#dataInfo .box i {
+    font-size: 40px;
+}
+
+#dataInfo .box .data {
+    text-align: center;
+}
+
+#dataInfo .box .data span {
+    font-size: 30px;
+}
+
+table {
+    width: 100%;
+    text-align: center;
+    border-spacing: 8px;
+}
+
+td,
+th {
+    background-color: #123;
+    border-radius: 8px;
+    height: 40px;
+}
+
+th {
+    background-color: #00b7ff55;
+}
+
+#price {
+    padding: 6px;
+    border-radius: 6px;
+    background-color: rgba(0, 247, 0, 0.664);
+}
+
+#count {
+    padding: 6px;
+    border-radius: 6px;
+    background-color: rgba(229, 255, 0, 0.719);}
